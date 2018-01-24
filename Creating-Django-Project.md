@@ -56,3 +56,6 @@ python manage.py makemigrations
 ```
 python manage.py migrate
 ```
+
+# Let create a user to post the post
+    python manage.py createsuperuser
