@@ -72,3 +72,15 @@ from .models import Post, Category
 admin.site.register(Category)
 admin.site.register(Post)
 ```
+
+# Let login to django admin panel http://localhost:8000/admin/
+
+
+# You can see nice admin panel
+
+
+# Lets open Users Section , You can see user you have created
+
+# Lets open Category and add some category
+
+# Lets open Post Model and add some post
