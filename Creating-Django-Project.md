@@ -59,3 +59,16 @@ python manage.py migrate
 
 # Let create a user to post the post
     python manage.py createsuperuser
+
+
+# open blog/post/admin.py and registers Post and Category Model
+
+```
+from django.contrib import admin
+
+# Register your models here.
+from .models import Post, Category
+
+admin.site.register(Category)
+admin.site.register(Post)
+```
