@@ -48,3 +48,11 @@ class Post(models.Model):
         return self.title
 
 ```
+
+# Lets do migrations and migrate
+```
+python manage.py makemigrations
+```
+```
+python manage.py migrate
+```
