@@ -108,6 +108,15 @@ class PostDetail(DetailView):
     model = Post
 
 ```
+We have created django views for Post List and Post Detail. It is Simple isn't it.
 
+ListView - Given by Django Which will give all list for given model here Post
+
+DetailView - Given By Django Which will give detail page of post id
+
+# Lets create landing.html and detail.html in blog/post/templates/post/
+     blog/post/templates/post/langing.html
+
+     blog/post/templates/post/detail.html
 
 
