@@ -49,7 +49,11 @@ class Post(models.Model):
         return self.title
 
 ```
-
+# Open blog/settings.py and add following code at the end of the file
+```
+MEDIA_URL = "/media/"
+MEDIA_ROOT = os.path.join(BASE_DIR,'media/')
+```
 # Lets create database table by doing migrations and migrate
 ```
 python manage.py makemigrations
