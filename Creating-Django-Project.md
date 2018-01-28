@@ -2,7 +2,7 @@
 
   `django-admin startapp post`
 
-# Now register post to  in settings
+# Now register post to INSTALLED_APPS in settings.py
 
 ```
 INSTALLED_APPS = [
@@ -18,10 +18,11 @@ INSTALLED_APPS = [
 ```
 
 
-# Now Lets make Model for post and post category
-*    open blog/post/models.py
+# Now Lets make Model for **Post** and **Post Category**
+*    open blog/post/models.py and add the following code.
 
 ```
+
 from django.contrib.auth import get_user_model
 from django.db import models
 
@@ -49,7 +50,7 @@ class Post(models.Model):
 
 ```
 
-# Lets do migrations and migrate
+# Lets create database table by doing migrations and migrate
 ```
 python manage.py makemigrations
 ```
@@ -57,7 +58,7 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 
-# Let create a user to post the post
+# Let create one superuser user to post the post
     python manage.py createsuperuser
 
 
@@ -81,6 +82,32 @@ admin.site.register(Post)
 
 # Lets open Users Section , You can see user you have created
 
-# Lets open Category and add some category
+# Lets open Category and add Some category
 
 # Lets open Post Model and add some post
+
+
+# Now We need a list of all posts in our homepage and when we click on post we need to show detail of that post.
+
+# Open blog/post/views.py and add the following code
+
+```
+# Create your views here.
+from django.views.generic import ListView, DetailView
+
+from post.models import Post
+
+
+class LandingPage(ListView):
+    template_name = 'post/landing.html'
+    model = Post
+
+
+class PostDetail(DetailView):
+    template_name = 'post/detail.html'
+    model = Post
+
+```
+
+
+
