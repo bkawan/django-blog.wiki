@@ -46,7 +46,8 @@
 ###### Verify
       (venv) bkawan@ubuntu:$ django-admin --version
 
-###### Output
       Output
       2.0.1
 
+###### To Deactivate Virtual Environment
+      $ deactivate
