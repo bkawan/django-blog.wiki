@@ -28,27 +28,18 @@
 ###### You have successfully installed virtualenv.
 
 ### 4. Install Django
-
+###### Install Django within a virtualenv.
     $ mkdir web-apps
     $ cd web-apps
     
-### Go to projects folder
-    cd django-blog
+###### Inside web-apps Let's make virtual environment. Lets call it venv
+      $ virtualenv venv
+
+###### Activate Virtual Environment
+      $ source venv/bin/activate
+
+###### You will have similar looks  on terminal
+      (venv) bkawan@ubuntu:$ 
     
-### Create virtualenv using Python3
-    virtualenv -p python3 venv
 
-### Active your virtual environment:    
-    
-    source venv/bin/activate
-  
-### To deactivate:
-
-    deactivate
-
-### Activate your virtuale environment
-      source venv/bin/activate
-  
-### Check python on terminal
-    python
 
