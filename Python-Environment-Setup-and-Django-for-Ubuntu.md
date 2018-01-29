@@ -40,6 +40,13 @@
 
 ###### You will have similar looks  on terminal
       (venv) bkawan@ubuntu:$ 
-    
 
+###### Install Django
+      (venv) bkawan@ubuntu:$ pip install django
+###### Verify
+      (venv) bkawan@ubuntu:$ django-admin --version
+
+###### Output
+      Output
+      2.0.1
 
