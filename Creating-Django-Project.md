@@ -1,3 +1,8 @@
+### We will be making very simple blog/cms app
+
+###### 1. Create a new Django Project
+   $ django-admin startproject blog
+
 # Create django app call post.
 
   `django-admin startapp post`
