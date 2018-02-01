@@ -10,7 +10,6 @@
 #### 2. Go to blog Directory and lets run server
      $ cd blog
 
-
      $ python manage.py runserver
 
 You will see some like below
@@ -27,15 +26,13 @@ You could see something similar to following
 This will create a tables in our database
 
 
-#### Creating the Post app¶.
+#### Creating the Post app.
 
   `django-admin startapp post`
 
 That’ll create a directory post, which is laid out like this:
 
 ![post directory](https://i.imgur.com/aJu7Tlm.png)
-
-
 
 ***
 ### 4.  Lets tell our project that the **post** app is installed 
@@ -56,8 +53,8 @@ INSTALLED_APPS = [
 ```
 
 
-# Now Lets make Model for **Post** and **Post Category**
-*  open blog/post/models.py and add the following code.
+#### 5. Now Lets Create Model for **Post** and **Post Category**
+######  open blog/post/models.py and add the following code.
 
 ```
 
@@ -87,22 +84,27 @@ class Post(models.Model):
         return self.title
 
 ```
-# Open blog/settings.py and add following code at the end of the file
+#### 6 Lets add media path 
+
+###### Open blog/settings.py and add following code at the end of the file
+
 ```
 MEDIA_URL = "/media/"
 MEDIA_ROOT = os.path.join(BASE_DIR,'media/')
 ```
-# Lets create database table by doing migrations and migrate
+#### 7. Lets create database table by doing migrations and migrate
 ```
-python manage.py makemigrations
+$ python manage.py makemigrations
 ```
 ```
-python manage.py migrate
+$ python manage.py migrate
 ```
 
-# Let create one superuser user to post the post
-    python manage.py createsuperuser
+#### 8. Creating an admin user
+    $ python manage.py createsuperuser
 
+You could see something like below
+![djangoadmin](https://i.imgur.com/EbIa7NW.png)
 
 # open blog/post/admin.py and registers Post and Category Model
 
