@@ -7,6 +7,11 @@
 
    ![startproject](https://i.imgur.com/RyEHNqn.png)
 
+#### 2. Go to blog Directory and lets run server
+     $ cd blog
+    
+     $ python manage.py runserver
+
 # Create django app call post.
 
   `django-admin startapp post`
