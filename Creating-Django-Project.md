@@ -9,14 +9,38 @@
 
 #### 2. Go to blog Directory and lets run server
      $ cd blog
-    
+
+
      $ python manage.py runserver
 
-# Create django app call post.
+You will see some like below
+
+![python manage.py runserver](https://i.imgur.com/Q4CKpw0.png)
+
+###### 3 Lets migrate 
+     $ python manage.py migrate
+
+You could see something similar to following
+
+![migrate](https://i.imgur.com/BAbfAdg.png)
+
+This will create a tables in our database
+
+
+#### Creating the Post app¶.
 
   `django-admin startapp post`
 
-# Now register post to INSTALLED_APPS in settings.py
+That’ll create a directory post, which is laid out like this:
+
+![post directory](https://i.imgur.com/aJu7Tlm.png)
+
+
+
+***
+### 4.  Lets tell our project that the **post** app is installed 
+
+###### Open blog/blog/settings.py and add post in INSTALLED_APPS 
 
 ```
 INSTALLED_APPS = [
@@ -33,7 +57,7 @@ INSTALLED_APPS = [
 
 
 # Now Lets make Model for **Post** and **Post Category**
-*    open blog/post/models.py and add the following code.
+*  open blog/post/models.py and add the following code.
 
 ```
 
