@@ -1,7 +1,11 @@
 ### We will be making very simple blog/cms app
 
-###### 1. Create a new Django Project
-   $ django-admin startproject blog
+#### 1. Create a new Django Project
+    $ django-admin startproject blog
+
+#### Let look at folder starproject **blog**
+
+   ![startproject](https://i.imgur.com/RyEHNqn.png)
 
 # Create django app call post.
 
