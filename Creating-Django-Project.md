@@ -146,8 +146,6 @@ admin.site.register(Post)
 
 ***
 
-***
-
 #### 13 Lets open Category and add Some category
 
 ###### You can click on **Add Category** and then Type some category and click on **Save and add another**
@@ -158,16 +156,18 @@ admin.site.register(Post)
 
 ***
 
+#### 14 Lets open Post Model and add some posts
+###### You can click on **Add Post** and then fill up some form  and click on **Save and add another**
+
+![Imgur](https://i.imgur.com/fwFUr84.png)
+
+##### I have added three posts here
+
+![Imgur](https://i.imgur.com/99iC3Po.png)
+
 ***
 
-#### 14 Lets open Post Model and add some post
-
-
-***
-
-***
-
-# Now We need a list of all posts in our homepage and when we click on post we need to show detail of that post.
+#### 15 Now We need a list of all posts in our homepage and when we click on post we need to show detail of that post.
 
 # Open blog/post/views.py and add the following code
 
@@ -181,6 +181,8 @@ from post.models import Post
 class LandingPage(ListView):
     template_name = 'post/landing.html'
     model = Post
+    ordering = ['-created_at']
+
 
 
 class PostDetail(DetailView):
@@ -188,18 +190,23 @@ class PostDetail(DetailView):
     model = Post
 
 ```
-We have created django views for Post List and Post Detail. It is Simple isn't it.
+###### We have created django views for Post List and Post Detail. It is Simple isn't it.
 
 ListView - Given by Django Which will give all list for given model here Post
 
 DetailView - Given By Django Which will give detail page of post id
 
-# Lets create landing.html and detail.html in blog/post/templates/post/
+***
+
+### Frontend Stuff
+
+#### 16 Lets create landing.html and detail.html in blog/post/templates/post/
      blog/post/templates/post/landing.html
 
      blog/post/templates/post/detail.html
 
-# open blog/post/templates/post/landing.html and add following code
+#### 17 Landing Page/ Home Page
+##### open blog/post/templates/post/landing.html and add following code
 
 ```
 <!DOCTYPE html>
@@ -266,7 +273,8 @@ DetailView - Given By Django Which will give detail page of post id
 </html>
 ```
 
-## Now open blog/post/templates/detail.html and add the code below
+#### 18 Detail Page
+#####  Now open blog/post/templates/detail.html and add the code below
 
 ```
 <!DOCTYPE html>
@@ -309,7 +317,8 @@ DetailView - Given By Django Which will give detail page of post id
 </html>
 ```
 
-# Now Let us add urls for homepage and post detail page
+#### 20 URLS
+##### Now Let us add urls for homepage and post detail page
   open blog/blog/urls.py and add following code
 
 ```
@@ -331,3 +340,16 @@ urlpatterns = [
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 
 ```
+
+ 
+#### 21 Go to http://localhost:8000/ 
+###### You could see some thing like this. All The Post List
+
+![Imgur](https://i.imgur.com/i3OISn0.png)
+
+***
+
+#### 22 Click on one of the post , you will be redirect to its detail page.
+##### You could see something like below
+
+![Imgur](https://i.imgur.com/i3OISn0.png)
