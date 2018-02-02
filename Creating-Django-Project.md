@@ -84,7 +84,7 @@ class Post(models.Model):
         return self.title
 
 ```
-#### 6 Lets add media path 
+#### 6 Lets add media path for our uploaded images 
 
 ###### Open blog/settings.py and add following code at the end of the file
 
@@ -169,7 +169,7 @@ admin.site.register(Post)
 
 #### 15 Now We need a list of all posts in our homepage and when we click on post we need to show detail of that post.
 
-# Open blog/post/views.py and add the following code
+###### Open blog/post/views.py and add the following code
 
 ```
 # Create your views here.
