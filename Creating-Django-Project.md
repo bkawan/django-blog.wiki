@@ -92,13 +92,21 @@ class Post(models.Model):
 MEDIA_URL = "/media/"
 MEDIA_ROOT = os.path.join(BASE_DIR,'media/')
 ```
+#### 7 . Since We have image field, Let's install Pillow first. Cannot use ImageField because Pillow is not installed.
+     $ pip install Pillow
 #### 7. Lets create database table by doing migrations and migrate
 ```
 $ python manage.py makemigrations
 ```
+##### You could see something like this below.
+![makemigraitons](https://i.imgur.com/M0v5Pwt.png)
+
 ```
 $ python manage.py migrate
 ```
+#### You could see something like this below
+
+![migrate](https://i.imgur.com/hWERi5E.png)
 
 #### 8. Creating an admin user
     $ python manage.py createsuperuser
@@ -106,7 +114,7 @@ $ python manage.py migrate
 You could see something like below
 ![djangoadmin](https://i.imgur.com/EbIa7NW.png)
 
-# open blog/post/admin.py and registers Post and Category Model
+#### 9. Let's Make the **post**  app modifiable in the admin. Open blog/post/admin.py and registers **Post** and **Category** Model
 
 ```
 from django.contrib import admin
