@@ -1,3 +1,16 @@
+# Python Environment Setup and Django for Ubuntu/Mac OSX/ Windows
+
+#### You can install and setup environment for Windows/ Mac OSX also. If you find it difficult, leave me a message.
+
+##### For Windows please follow this link 
+     https://www.codingforentrepreneurs.com/blog/install-python-django-on-windows/
+
+     https://docs.djangoproject.com/en/2.0/howto/windows/
+
+##### For Mac OSX please follow the link below
+    https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
+
+## P.S The instructions below is for linux(ubuntu) only.
 
 ### 1. Install python 3 ( If your os is not Ubuntu 16.04 )
 ###### Ubuntu 16.04 ships with both Python 3 and Python 2 pre-installed
@@ -7,8 +20,11 @@
 ###### Now Install python3 by following command
       $ sudo apt-get install python3
 
-###### Check
+###### Verify
       $ python3 -V
+      
+      Output
+      Python 3.6.3
 
 
 
@@ -32,8 +48,12 @@
     $ mkdir web-apps
     $ cd web-apps
     
-###### Inside web-apps Let's make virtual environment. Lets call it venv
+###### Inside web-apps Let's make virtual environment with python 3. Lets call it venv
       $ virtualenv venv
+      
+### OR 
+###### by giving python version (Alternate of above )
+      $ virtualenv -p python3 venv
 
 ###### Activate Virtual Environment
       $ source venv/bin/activate
@@ -44,10 +64,12 @@
 ###### Install Django
       (venv) bkawan@ubuntu:$ pip install django
 ###### Verify
-      (venv) bkawan@ubuntu:$ django-admin --version
+      (venv) bkawan@ubuntu:$ python -m django --version
 
       Output
-      2.0.1
+      2.0.2
 
 ###### To Deactivate Virtual Environment
       $ deactivate
+
+###### Thats all. You are ready to start django project now;
