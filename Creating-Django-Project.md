@@ -126,13 +126,21 @@ admin.site.register(Category)
 admin.site.register(Post)
 ```
 
-# Let login to django admin panel http://localhost:8000/admin/
+#### 10 Let login to django admin panel http://localhost:8000/admin/
+##### Enter username and password you have created earlier.
+
+##### You could see something like below.
+
+![Imgur](https://i.imgur.com/xQ9Bmcu.png)
 
 
-# You can see nice admin panel
+#### 11 Lets See Admin Section. You can see nice admin panel like below.
+##### You can see Post and Category model we have created along with default Users, and Group provided by Django.
+![Imgur](https://i.imgur.com/4wUrJK7.png)
 
 
-# Lets open Users Section , You can see user you have created
+#### 12 Lets open Users Section , You can see user you have created
+![Imgur](https://i.imgur.com/Q7w7a66.png)
 
 # Lets open Category and add Some category
 
