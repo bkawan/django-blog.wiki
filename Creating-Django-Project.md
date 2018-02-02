@@ -205,7 +205,7 @@ DetailView - Given By Django Which will give detail page of post id
 
      blog/post/templates/post/detail.html
 
-#### 17 Landing Page/ Home Page
+#### 17 Landing Page
 ##### open blog/post/templates/post/landing.html and add following code
 
 ```
@@ -352,4 +352,4 @@ urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 #### 22 Click on one of the post , you will be redirect to its detail page.
 ##### You could see something like below
 
-![Imgur](https://i.imgur.com/i3OISn0.png)
+![Imgur](https://i.imgur.com/S9Gy3QU.png)
