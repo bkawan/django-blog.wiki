@@ -140,12 +140,32 @@ admin.site.register(Post)
 
 
 #### 12 Lets open Users Section , You can see user you have created
+
 ![Imgur](https://i.imgur.com/Q7w7a66.png)
 
-# Lets open Category and add Some category
 
-# Lets open Post Model and add some post
+***
 
+***
+
+#### 13 Lets open Category and add Some category
+
+###### You can click on **Add Category** and then Type some category and click on **Save and add another**
+
+![Imgur](https://i.imgur.com/Yb88AYd.png)
+
+![Imgur](https://i.imgur.com/DAT3m37.png)
+
+***
+
+***
+
+#### 14 Lets open Post Model and add some post
+
+
+***
+
+***
 
 # Now We need a list of all posts in our homepage and when we click on post we need to show detail of that post.
 
